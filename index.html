@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Data Energy Consumption</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <div class="header-wrap">
+        <div>
+            <h1 class="page-title">TV Energy Consumption Dashboard</h1>
+            <div class="page-subtitle">Four visual summaries of TV energy and spot prices — at a glance</div>
+        </div>
+        <div class="legend-bar" id="legend"></div>
+    </div>
+
+    <div class="container">
+        <div class="charts-grid">
+            <div id="scatter-chart" class="chart-cell">
+                <div class="chart-title">Energy vs Star Rating</div>
+                <div class="chart-subtitle">Energy consumption by product rating</div>
+                <div class="chart-body" id="scatter-body"></div>
+            </div>
+            <div id="donut-chart" class="chart-cell">
+                <div class="chart-title">Mean Energy by Screen Type</div>
+                <div class="chart-subtitle">Average kWh/year by screen technology</div>
+                    <div class="chart-legend" id="donut-legend"></div>
+                    <div class="chart-body" id="donut-body"></div>
+            </div>
+            <div id="bar-chart" class="chart-cell">
+                <div class="chart-title">Energy for 55in TVs</div>
+                <div class="chart-subtitle">Average labelled energy consumption</div>
+                <div class="chart-body" id="bar-body"></div>
+            </div>
+            <div id="line-chart" class="chart-cell">
+                <div class="chart-title">Average Spot Prices (1998–2024)</div>
+                <div class="chart-subtitle">Historical average price (excl. Tas & Snowy)</div>
+                <div class="chart-body" id="line-body"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="scatter.js"></script>
+    <script type="module" src="donut.js"></script>
+    <script type="module" src="bar.js"></script>
+    <script type="module" src="line.js"></script>
+</body>
+</html>
